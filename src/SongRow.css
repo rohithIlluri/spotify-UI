@@ -1,16 +1,23 @@
 .songRow {
-    margin-left: 20px;
-    padding: 20px;
+    margin-left: 16px;
+    padding: 12px 20px;
     display:flex;
     align-items:center;
-    color:white;
+    color:var(--color-text);
 }
 
 .songRow:hover {
     cursor: pointer;
-    background-color:black;
-    opacity:0.8;
+    background: var(--glass-blue);
+    border: var(--border-blue);
+}
 
+.songRow.disabled,
+.songRow.disabled:hover {
+    cursor: not-allowed;
+    opacity: 0.5;
+    background: transparent;
+    border: none;
 }
 
 .songRow__info {
@@ -24,10 +31,14 @@
 .songRow__info > p {
     font-size: 14px;
     margin-top:3px;
-    color:gray;
+    color:var(--color-text-dim);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .songRow__album {
     height:40px;
     width:40px;
+    border-radius: 4px;
 }

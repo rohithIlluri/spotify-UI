@@ -1,7 +1,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
+import './theme.css';
 import './index.css';
 import App from './App';
+import { BrowserRouter as Router } from 'react-router-dom';
 import reportWebVitals from './reportWebVitals';
 import { DataLayer } from "./DataLayer";
 import { intialState } from './reducer';
@@ -9,10 +11,12 @@ import reducer from "./reducer";
 
 ReactDOM.render(
   <React.StrictMode>
-    <DataLayer intialState={intialState}
-     reducer={reducer} >
-    <App />
-    </DataLayer>
+    <Router>
+      <DataLayer intialState={intialState}
+       reducer={reducer} >
+        <App />
+      </DataLayer>
+    </Router>
   </React.StrictMode>,
   document.getElementById('root')
 );

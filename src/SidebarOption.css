@@ -1,11 +1,12 @@
 .sidebaroption{
     display: flex;
     align-items: center;
-    color: grey;
+    color: var(--color-text);
     height:40px;
     cursor: pointer;
-    transition:200ms color ease-in;
-
+    transition:200ms background ease-in, 200ms color ease-in;
+    border-radius: 8px;
+    padding: 0 6px;
 }
 
 .sidebar > hr {
@@ -15,7 +16,9 @@
 }
 
 .sidebaroption:hover{
-    color:white;
+    color: var(--color-text);
+    background: var(--glass-blue);
+    border: var(--border-blue);
 }
 
 .sidebaroption__icon{

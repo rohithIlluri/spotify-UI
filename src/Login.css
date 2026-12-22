@@ -2,20 +2,25 @@
     display: grid;
     place-items: center;
     height: 100vh;
-    background-color: black;
+    background-color: #fff;
 }
 
 .login > img {
-    width: 100%;
-
+    width: 220px;
+    opacity: 0.9;
 }
 
 .login > a {
-    padding: 20px;
-    background-color: #1db954;
-    border-radius: 99px;
-    font-weight:800;
-    color: white;
+    padding: 14px 24px;
+    background: var(--glass);
+    border: var(--border-translucent);
+    border-radius: 12px;
+    font-weight:700;
+    color: #000;
     text-decoration: none;
-
+    transition: background 160ms ease, border-color 160ms ease;
+}
+.login > a:hover {
+    background: var(--glass-blue);
+    border: var(--border-blue);
 }

@@ -1,12 +1,12 @@
 .sidebar { 
-    height: 100vh;
-    flex:0.2;
-    color: white;
-    min-width:230px;
-    padding-left: 10px;
-    padding-right: 10px;
-    height: 100vh;
-    background-color: #040404;
+    height: calc(100vh - var(--footer-h));
+    flex: 0 0 var(--sidebar-w);
+    color: var(--color-text);
+    min-width: var(--sidebar-w);
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: var(--color-bg-elev-1);
+    border-right: var(--border-translucent);
 }
 
 .sidebar__log{

@@ -3,21 +3,30 @@
     justify-content: space-between;
     position:fixed;
     bottom:0;
-    height:65px;
-    width: 96%;
-    background-color:#282828 ;
-    padding:20px;
+    height: var(--footer-h);
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: transparent;
+    background: var(--glass);
+    backdrop-filter: blur(var(--backdrop-blur));
+    -webkit-backdrop-filter: blur(var(--backdrop-blur));
+    padding: 12px 16px;
+    border-top: var(--border-translucent);
+    box-shadow: var(--shadow-soft);
 }
-.footer__right * .MuiSlider-root {
-    color: green;
+.footer:hover { background: var(--glass-blue-strong); border-top: var(--border-blue); }
+
+.footer__right .MuiSlider-root {
+    color: var(--color-brand);
 }
 
 .footer__left {
-    flex:0.3;
+    flex:0.25;
     display: flex;
     align-items: center;
-    color: white;
-    width:300px;
+    color: var(--color-text);
+    min-width:280px;
 }
 
 .footer__albumlogo{
@@ -28,7 +37,7 @@
 }
 
 .footer__green {
-    color: #1ed15e;
+    color: var(--color-brand);
 }
 
 .footer__songInfo > h4 {
@@ -36,26 +45,36 @@
 }
 
 .footer__center {
-    flex:0.4;
-    padding:0 100px;
-    color: white;
+    flex:0.5;
+    padding:0 40px;
+    color: var(--color-text);
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    max-width: 300px;
+    justify-content: center;
+    gap: 16px;
 }
 
 .footer__right {
-    flex:0.3;
+    flex:0.25;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: white;
+    flex-direction: column;
+    gap: 6px;
+    align-items: stretch;
+    color: var(--color-text);
 }
 
 .footer__icon:hover,
 .footer__green:hover{
     transition:transform 0.2s ease-in;
     transform:scale(1.2) !important;
+    color: var(--color-brand);
+}
+
+.footer__toggle.active { color: var(--color-brand); }
+
+.footer__status {
+    font-size: 12px;
+    color: var(--color-text-dim);
+    text-align: right;
 }
 
